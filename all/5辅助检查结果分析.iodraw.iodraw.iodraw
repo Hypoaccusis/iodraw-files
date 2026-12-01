@@ -376,12 +376,6 @@
             <mxPoint x="950" y="2565" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="fDPfISF-Z9PTLU_AD0kp-175" value="" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;" vertex="1" parent="1">
-          <mxGeometry x="560" y="2645" width="50" height="135" as="geometry" />
-        </mxCell>
-        <mxCell id="fDPfISF-Z9PTLU_AD0kp-176" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: initial; font-size: 14px;&quot;&gt;&lt;font face=&quot;Lora, PingFang SC, Microsoft YaHei, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, SimHei&quot; color=&quot;#222222&quot;&gt;Upper OP-FH&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="610" y="2750" width="120" height="60" as="geometry" />
-        </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-177" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font face=&quot;Lora, PingFang SC, Microsoft YaHei, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, SimHei&quot; color=&quot;#222222&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;O-Meridian to Pog&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="610" y="2620" width="130" height="60" as="geometry" />
         </mxCell>
@@ -413,16 +407,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-184" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;strong style=&quot;box-sizing: border-box; margin: 0px; padding: 0px; color: rgb(34, 34, 34); font-family: Lora, &amp;quot;PingFang SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, &amp;quot;Noto Sans&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, SimHei; font-size: 16px; background-color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;box-sizing: border-box; margin: 0px; padding: 0px;&quot;&gt;颏点偏离中线达10.4 mm&lt;/span&gt;&lt;/strong&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255); color: rgb(34, 34, 34); font-family: Lora, &amp;quot;PingFang SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, &amp;quot;Noto Sans&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, SimHei; font-size: 16px;&quot;&gt;，属于显著面部不对称&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1155" y="2635" width="230" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="fDPfISF-Z9PTLU_AD0kp-185" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: initial; font-size: 14px;&quot;&gt;&lt;font face=&quot;Lora, PingFang SC, Microsoft YaHei, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, SimHei&quot; color=&quot;#222222&quot;&gt;19.3°&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="770" y="2765" width="120" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="fDPfISF-Z9PTLU_AD0kp-186" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1">
-          <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="730" y="2780" as="sourcePoint" />
-            <mxPoint x="770" y="2780" as="targetPoint" />
-          </mxGeometry>
+          <mxGeometry x="1155" y="2635" width="345" height="30" as="geometry" />
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-187" value="面部不对称评估" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="440" y="2695" width="120" height="35" as="geometry" />
@@ -431,33 +416,6 @@
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="890" y="2665" as="sourcePoint" />
             <mxPoint x="920" y="2685" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="fDPfISF-Z9PTLU_AD0kp-189" value="正常参考" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="910" y="2762.5" width="60" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="fDPfISF-Z9PTLU_AD0kp-190" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1">
-          <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="970" y="2776.5" as="sourcePoint" />
-            <mxPoint x="1010" y="2776.5" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="fDPfISF-Z9PTLU_AD0kp-191" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font face=&quot;Lora, PingFang SC, Microsoft YaHei, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, SimHei&quot; color=&quot;#222222&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;9.3°±1.0°&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1010" y="2762.5" width="80" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="fDPfISF-Z9PTLU_AD0kp-192" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1">
-          <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="1090" y="2775.5" as="sourcePoint" />
-            <mxPoint x="1130" y="2775.5" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="fDPfISF-Z9PTLU_AD0kp-193" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font face=&quot;Lora, PingFang SC, Microsoft YaHei, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, SimHei&quot; color=&quot;#222222&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;𬌗平面陡峭，远超正常&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1130" y="2762.5" width="230" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="fDPfISF-Z9PTLU_AD0kp-194" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" target="fDPfISF-Z9PTLU_AD0kp-189">
-          <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="890" y="2777.5" as="sourcePoint" />
-            <mxPoint x="910" y="2812.5" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
