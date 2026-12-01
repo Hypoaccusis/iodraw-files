@@ -14,7 +14,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-2" value="&lt;h1 style=&quot;box-sizing: border-box; margin: 16px 0px 0px; padding: 0px; line-height: 1.5; color: rgb(34, 34, 34); font-size: 17px; font-family: Lora, &amp;quot;PingFang SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, &amp;quot;Noto Sans&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, SimHei; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;box-sizing: border-box; margin: 0px; padding: 0px;&quot;&gt;矢状向指标&lt;/span&gt;&lt;/h1&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="500" y="1260" width="120" height="60" as="geometry" />
+          <mxGeometry x="500" y="1280" width="120" height="40" as="geometry" />
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-3" value="" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;" vertex="1" parent="1">
           <mxGeometry x="620" y="1165" width="50" height="250" as="geometry" />
@@ -178,7 +178,7 @@
             <mxPoint x="1370" y="1418" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="fDPfISF-Z9PTLU_AD0kp-49" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;color: rgb(34, 34, 34); font-family: Lora, &amp;quot;PingFang SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, &amp;quot;Noto Sans&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, SimHei; font-size: 14px; background-color: rgb(255, 255, 255);&quot;&gt;下颌骨位置轻度前移&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="fDPfISF-Z9PTLU_AD0kp-49" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;color: rgb(34, 34, 34); font-family: Lora, &amp;quot;PingFang SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, &amp;quot;Noto Sans&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, SimHei; font-size: 14px; background-color: rgb(255, 255, 255);&quot;&gt;上下颌矢状向关系改善&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1370" y="1405" width="160" height="30" as="geometry" />
         </mxCell>
       </root>
