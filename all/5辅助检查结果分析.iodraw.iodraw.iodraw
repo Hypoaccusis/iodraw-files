@@ -67,8 +67,8 @@
             <mxPoint x="1270" y="1168" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="fDPfISF-Z9PTLU_AD0kp-19" value="差值" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1180" y="1165" width="60" height="30" as="geometry" />
+        <mxCell id="fDPfISF-Z9PTLU_AD0kp-19" value="&lt;span style=&quot;color: rgb(34, 34, 34); font-family: Lora, &amp;quot;PingFang SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, &amp;quot;Noto Sans&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, SimHei; font-size: 14px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;+1.9&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1270" y="1155" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
