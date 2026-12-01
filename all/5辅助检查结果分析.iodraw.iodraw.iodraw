@@ -173,10 +173,10 @@
           <mxGeometry x="1370" y="1405" width="160" height="30" as="geometry" />
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-50" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="490" y="1523.99" width="120" height="60" as="geometry" />
+          <mxGeometry x="490" y="1523.99" width="120" height="36.01" as="geometry" />
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-51" value="矢状向指标" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="500" y="1265" width="120" height="60" as="geometry" />
+          <mxGeometry x="500" y="1272.5" width="120" height="35" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
