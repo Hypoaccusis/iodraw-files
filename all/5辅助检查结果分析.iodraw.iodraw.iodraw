@@ -55,19 +55,10 @@
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-25" value="&lt;span style=&quot;color: rgb(34, 34, 34); font-family: Lora, &amp;quot;PingFang SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, &amp;quot;Noto Sans&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, SimHei; font-size: 14px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;75.0&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1000" y="1240" width="120" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="fDPfISF-Z9PTLU_AD0kp-28" value="&lt;span style=&quot;color: rgb(34, 34, 34); font-family: Lora, &amp;quot;PingFang SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, &amp;quot;Noto Sans&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, SimHei; font-size: 14px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;76.2&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1000" y="1310" width="120" height="30" as="geometry" />
-        </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-29" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="960" y="1255" as="sourcePoint" />
             <mxPoint x="1000" y="1255" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="fDPfISF-Z9PTLU_AD0kp-30" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1">
-          <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="960" y="1324.5" as="sourcePoint" />
-            <mxPoint x="1000" y="1324.5" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-31" value="" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;rotation=-180;" vertex="1" parent="1">
@@ -97,19 +88,10 @@
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-38" value="&lt;span style=&quot;color: rgb(34, 34, 34); font-family: Lora, &amp;quot;PingFang SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, &amp;quot;Noto Sans&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, SimHei; font-size: 14px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;1.6&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1000" y="1370" width="120" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="fDPfISF-Z9PTLU_AD0kp-41" value="&lt;span style=&quot;color: rgb(34, 34, 34); font-family: Lora, &amp;quot;PingFang SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, &amp;quot;Noto Sans&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, SimHei; font-size: 14px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;3.4&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1000" y="1440" width="120" height="30" as="geometry" />
-        </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-42" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="960" y="1385" as="sourcePoint" />
             <mxPoint x="1000" y="1385" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="fDPfISF-Z9PTLU_AD0kp-43" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1">
-          <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="960" y="1454.5" as="sourcePoint" />
-            <mxPoint x="1000" y="1454.5" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-44" value="" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;rotation=-180;" vertex="1" parent="1">
