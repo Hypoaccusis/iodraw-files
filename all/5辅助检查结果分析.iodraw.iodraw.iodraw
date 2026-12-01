@@ -8,7 +8,7 @@
           <mxGeometry x="200" y="1423.9921875" width="200" height="100" as="geometry" />
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-2" value="&lt;h1 style=&quot;box-sizing: border-box; margin: 16px 0px 0px; padding: 0px; line-height: 1.5; color: rgb(34, 34, 34); text-align: start; background-color: rgb(255, 255, 255); font-size: 17px;&quot;&gt;&lt;span style=&quot;box-sizing: border-box; margin: 0px; padding: 0px;&quot;&gt;&lt;font face=&quot;Tahoma&quot;&gt;矢状向指标&lt;/font&gt;&lt;/span&gt;&lt;/h1&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="500" y="1280" width="120" height="40" as="geometry" />
+          <mxGeometry x="500" y="1280" width="120" height="80" as="geometry" />
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-3" value="" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;" vertex="1" parent="1">
           <mxGeometry x="620" y="1165" width="50" height="250" as="geometry" />
