@@ -29,7 +29,7 @@
           <mxGeometry x="670" y="1390" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-9" value="" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;" vertex="1" parent="1">
-          <mxGeometry x="790" y="1120" width="50" height="70" as="geometry" />
+          <mxGeometry x="790" y="1135" width="50" height="70" as="geometry" />
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-10" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="680" y="1320" width="120" height="60" as="geometry" />
@@ -38,7 +38,7 @@
           <mxGeometry x="840" y="1190" width="120" height="40" as="geometry" />
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-12" value="治疗前" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="840" y="1080" width="120" height="60" as="geometry" />
+          <mxGeometry x="840" y="1130" width="120" height="35" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
