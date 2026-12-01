@@ -10,7 +10,7 @@
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-1" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="400" y="1460" as="sourcePoint" />
-            <mxPoint x="450" y="1410" as="targetPoint" />
+            <mxPoint x="540" y="1290" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
