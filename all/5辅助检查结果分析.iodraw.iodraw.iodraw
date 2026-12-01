@@ -383,9 +383,9 @@
           <mxGeometry x="610" y="2750" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-177" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font face=&quot;Lora, PingFang SC, Microsoft YaHei, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, SimHei&quot; color=&quot;#222222&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;O-Meridian to Pog&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="610" y="2620" width="120" height="60" as="geometry" />
+          <mxGeometry x="610" y="2620" width="130" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="fDPfISF-Z9PTLU_AD0kp-178" value="41.6" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="fDPfISF-Z9PTLU_AD0kp-178" value="-10.4 mm" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="795" y="2635" width="120" height="30" as="geometry" />
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-179" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1">
