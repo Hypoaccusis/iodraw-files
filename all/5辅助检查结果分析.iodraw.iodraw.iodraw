@@ -9,8 +9,8 @@
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-1" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="710" y="1360" as="sourcePoint" />
-            <mxPoint x="760" y="1310" as="targetPoint" />
+            <mxPoint x="400" y="1460" as="sourcePoint" />
+            <mxPoint x="450" y="1410" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
