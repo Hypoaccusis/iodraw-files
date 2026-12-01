@@ -7,11 +7,14 @@
         <mxCell id="3YbBTGY33KtzFnJxRBbD-1" value="辅助检查2（头影测量）" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
           <mxGeometry x="200" y="1423.9921875" width="200" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="fDPfISF-Z9PTLU_AD0kp-1" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+        <mxCell id="fDPfISF-Z9PTLU_AD0kp-1" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" target="fDPfISF-Z9PTLU_AD0kp-2">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="400" y="1460" as="sourcePoint" />
             <mxPoint x="540" y="1290" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="fDPfISF-Z9PTLU_AD0kp-2" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="1260" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
