@@ -142,7 +142,7 @@
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-111" value="&lt;span style=&quot;color: rgb(34, 34, 34); font-family: Lora, &amp;quot;PingFang SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, &amp;quot;Noto Sans&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, SimHei; font-size: 14px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;ANB&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="650" y="2360" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="fDPfISF-Z9PTLU_AD0kp-112" value="41.6" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="fDPfISF-Z9PTLU_AD0kp-112" value="-1.9 mm" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="810" y="2125" width="120" height="30" as="geometry" />
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-113" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1">
