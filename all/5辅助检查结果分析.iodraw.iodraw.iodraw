@@ -257,7 +257,7 @@
           <mxGeometry x="610" y="1825" width="50" height="135" as="geometry" />
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-138" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: initial; font-size: 14px;&quot;&gt;&lt;font face=&quot;Lora, PingFang SC, Microsoft YaHei, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, SimHei&quot; color=&quot;#222222&quot;&gt;Upper OP-FH&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="660" y="2050" width="120" height="60" as="geometry" />
+          <mxGeometry x="660" y="1930" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-139" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: initial; font-size: 14px;&quot;&gt;&lt;font face=&quot;Lora, PingFang SC, Microsoft YaHei, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, SimHei&quot; color=&quot;#222222&quot;&gt;FMA&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="660" y="1800" width="120" height="60" as="geometry" />
@@ -293,16 +293,16 @@
           <mxGeometry x="1180" y="1815" width="230" height="30" as="geometry" />
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-148" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: initial; font-size: 14px;&quot;&gt;&lt;font face=&quot;Lora, PingFang SC, Microsoft YaHei, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, SimHei&quot; color=&quot;#222222&quot;&gt;19.3°&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="820" y="2065" width="120" height="30" as="geometry" />
+          <mxGeometry x="820" y="1945" width="120" height="30" as="geometry" />
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-149" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="780" y="2080" as="sourcePoint" />
-            <mxPoint x="820" y="2080" as="targetPoint" />
+            <mxPoint x="780" y="1960" as="sourcePoint" />
+            <mxPoint x="820" y="1960" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-152" value="垂直向指标" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="490" y="1932.5" width="120" height="35" as="geometry" />
+          <mxGeometry x="490" y="1875" width="120" height="35" as="geometry" />
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-153" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="fDPfISF-Z9PTLU_AD0kp-141" target="fDPfISF-Z9PTLU_AD0kp-143">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
@@ -311,30 +311,30 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-154" value="正常参考" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="960" y="2062.5" width="60" height="30" as="geometry" />
+          <mxGeometry x="960" y="1942.5" width="60" height="30" as="geometry" />
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-155" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="1020" y="2076.5" as="sourcePoint" />
-            <mxPoint x="1060" y="2076.5" as="targetPoint" />
+            <mxPoint x="1020" y="1956.5" as="sourcePoint" />
+            <mxPoint x="1060" y="1956.5" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-156" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font face=&quot;Lora, PingFang SC, Microsoft YaHei, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, SimHei&quot; color=&quot;#222222&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;9.3°±1.0°&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1060" y="2062.5" width="80" height="30" as="geometry" />
+          <mxGeometry x="1060" y="1942.5" width="80" height="30" as="geometry" />
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-157" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="1140" y="2075.5" as="sourcePoint" />
-            <mxPoint x="1180" y="2075.5" as="targetPoint" />
+            <mxPoint x="1140" y="1955.5" as="sourcePoint" />
+            <mxPoint x="1180" y="1955.5" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-158" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font face=&quot;Lora, PingFang SC, Microsoft YaHei, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, SimHei&quot; color=&quot;#222222&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;𬌗平面陡峭，远超正常&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1180" y="2062.5" width="230" height="30" as="geometry" />
+          <mxGeometry x="1180" y="1942.5" width="230" height="30" as="geometry" />
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-159" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" target="fDPfISF-Z9PTLU_AD0kp-154">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="940" y="2077.5" as="sourcePoint" />
-            <mxPoint x="960" y="2112.5" as="targetPoint" />
+            <mxPoint x="940" y="1957.5" as="sourcePoint" />
+            <mxPoint x="960" y="1992.5" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
