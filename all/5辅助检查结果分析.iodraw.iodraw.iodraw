@@ -142,7 +142,7 @@
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-40" value="治疗前" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="840" y="1370" width="120" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="fDPfISF-Z9PTLU_AD0kp-41" value="&lt;span style=&quot;color: rgb(34, 34, 34); font-family: Lora, &amp;quot;PingFang SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, &amp;quot;Noto Sans&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, SimHei; font-size: 14px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;76.2&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="fDPfISF-Z9PTLU_AD0kp-41" value="&lt;span style=&quot;color: rgb(34, 34, 34); font-family: Lora, &amp;quot;PingFang SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, &amp;quot;Noto Sans&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, SimHei; font-size: 14px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;3.4&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1000" y="1440" width="120" height="30" as="geometry" />
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-42" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="fDPfISF-Z9PTLU_AD0kp-40">
@@ -169,7 +169,7 @@
             <mxPoint x="1270" y="1418" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="fDPfISF-Z9PTLU_AD0kp-47" value="&lt;span style=&quot;color: rgb(34, 34, 34); font-family: Lora, &amp;quot;PingFang SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, &amp;quot;Noto Sans&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, SimHei; font-size: 14px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;+1.2&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="fDPfISF-Z9PTLU_AD0kp-47" value="&lt;span style=&quot;color: rgb(34, 34, 34); font-family: Lora, &amp;quot;PingFang SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, &amp;quot;Noto Sans&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, SimHei; font-size: 14px; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;+1.8&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1270" y="1405" width="60" height="30" as="geometry" />
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-48" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1">
