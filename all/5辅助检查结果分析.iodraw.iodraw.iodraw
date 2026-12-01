@@ -38,12 +38,12 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-19" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: initial; font-size: 14px;&quot;&gt;&lt;font face=&quot;Lora, PingFang SC, Microsoft YaHei, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, SimHei&quot; color=&quot;#222222&quot;&gt;82.0°±2.0°&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1070" y="1155" width="60" height="30" as="geometry" />
+          <mxGeometry x="1070" y="1155" width="80" height="30" as="geometry" />
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-22" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="1330" y="1168" as="sourcePoint" />
-            <mxPoint x="1370" y="1168" as="targetPoint" />
+            <mxPoint x="1160" y="1168" as="sourcePoint" />
+            <mxPoint x="1200" y="1168" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="fDPfISF-Z9PTLU_AD0kp-23" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: initial; font-size: 14px;&quot;&gt;&lt;font face=&quot;Lora, PingFang SC, Microsoft YaHei, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, SimHei&quot; color=&quot;#222222&quot;&gt;上颌骨位置轻度前移&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
