@@ -1,0 +1,185 @@
+<mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0" version="24.7.17">
+  <diagram name="第 1 页" id="DKjY6xRJe1HW7OjkQ-yc">
+    <mxGraphModel dx="1453" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-1" value="辅助检查2" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="200" y="1423.9921875" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-2" value="治疗前CT" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="540" y="1080.00006" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;noEdgeStyle=1;orthogonal=1;" parent="1" source="3YbBTGY33KtzFnJxRBbD-1" target="3YbBTGY33KtzFnJxRBbD-2" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="412" y="1440.2421875" />
+              <mxPoint x="470" y="1105" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-4" value="骨骼：右侧下颌支、髁突发育不良；右侧颅面软组织容积不足；右侧眶平面更高，眶平面不对称" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="850" y="770" width="190" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;noEdgeStyle=1;orthogonal=1;" parent="1" source="3YbBTGY33KtzFnJxRBbD-2" target="3YbBTGY33KtzFnJxRBbD-4" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="752" y="848.10006" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-12" value="牙列：恒牙列；18/28/38/48埋伏；14与44锁结" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="850" y="950" width="160" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;noEdgeStyle=1;orthogonal=1;" parent="1" source="3YbBTGY33KtzFnJxRBbD-2" target="3YbBTGY33KtzFnJxRBbD-12" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="770" y="990" />
+              <mxPoint x="830" y="990" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-22" value="其他：耳前瘘管切除术后改变" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="840" y="1120" width="170" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;noEdgeStyle=1;orthogonal=1;" parent="1" source="3YbBTGY33KtzFnJxRBbD-2" target="3YbBTGY33KtzFnJxRBbD-22" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="770" y="1140" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-44" value="治疗前曲面断层X片" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="540" y="1354.046875" width="160" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;noEdgeStyle=1;orthogonal=1;" parent="1" source="3YbBTGY33KtzFnJxRBbD-1" target="3YbBTGY33KtzFnJxRBbD-44" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="414" y="1462.7421875" />
+              <mxPoint x="488" y="1379.046875" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-46" value="18/28/38/48埋伏" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="850" y="1216" width="180" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;noEdgeStyle=1;orthogonal=1;" parent="1" source="3YbBTGY33KtzFnJxRBbD-44" target="3YbBTGY33KtzFnJxRBbD-46" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="752" y="1365.7135416666667" />
+              <mxPoint x="828" y="1278.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-52" value="14、44锁结" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="840" y="1353.5" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;noEdgeStyle=1;orthogonal=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="3YbBTGY33KtzFnJxRBbD-44" target="3YbBTGY33KtzFnJxRBbD-52" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="754" y="1379.046875" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-60" value="右侧下颌支、髁突发育欠佳" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="840" y="1518.5" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-61" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;noEdgeStyle=1;orthogonal=1;" parent="1" source="3YbBTGY33KtzFnJxRBbD-44" target="3YbBTGY33KtzFnJxRBbD-60" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="752" y="1392.3802083333333" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-68" value="牵张器植入后CT重建" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="510" y="1825.9975" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-69" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;noEdgeStyle=1;orthogonal=1;" parent="1" source="3YbBTGY33KtzFnJxRBbD-1" target="3YbBTGY33KtzFnJxRBbD-68" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="414" y="1485.2421875" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-70" value="牵张器在位、固位良好，螺钉无松动断裂" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="850" y="1651" width="180" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-71" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;noEdgeStyle=1;orthogonal=1;" parent="1" source="3YbBTGY33KtzFnJxRBbD-68" target="3YbBTGY33KtzFnJxRBbD-70" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-76" value="原有骨骼畸形同前：右侧下颌支髁突发育不良、眶平面不对称、右侧眶平面偏高、右侧软组织容积不足" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="840" y="1793.5" width="200" height="86.5" as="geometry" />
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-77" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;noEdgeStyle=1;orthogonal=1;" parent="1" source="3YbBTGY33KtzFnJxRBbD-68" target="3YbBTGY33KtzFnJxRBbD-76" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-84" value="牙列：恒牙列，18/28/38/48埋伏，14与44锁结" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="840" y="1950" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-85" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;noEdgeStyle=1;orthogonal=1;" parent="1" source="3YbBTGY33KtzFnJxRBbD-68" target="3YbBTGY33KtzFnJxRBbD-84" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-92" value="未见病理性骨折、异常骨吸收" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="850" y="2076" width="180" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-93" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;noEdgeStyle=1;orthogonal=1;" parent="1" source="3YbBTGY33KtzFnJxRBbD-68" target="3YbBTGY33KtzFnJxRBbD-92" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="760" y="1920" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-98" value="治疗后曲面断层X片" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="500" y="2139.2822059645064" width="240" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-99" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;noEdgeStyle=1;orthogonal=1;" parent="1" source="3YbBTGY33KtzFnJxRBbD-1" target="3YbBTGY33KtzFnJxRBbD-98" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="412" y="1507.7421875" />
+              <mxPoint x="488" y="2164.2822059645064" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-100" value="右侧下颌支高度增加，颌骨不对称改善；牵张间隙新生骨痂，骨连续性尚可；牵张器已拆除，可见螺钉孔影" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="840" y="2160" width="200" height="91" as="geometry" />
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-101" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;noEdgeStyle=1;orthogonal=1;" parent="1" source="3YbBTGY33KtzFnJxRBbD-98" target="3YbBTGY33KtzFnJxRBbD-100" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="752" y="2149.2822059645064" />
+              <mxPoint x="828" y="2204.714907330247" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-106" value="恒牙列，18/28/38/48仍埋伏；14与44锁结持续存在，后续正畸处理" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="850" y="2280" width="180" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-107" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;noEdgeStyle=1;orthogonal=1;" parent="1" source="3YbBTGY33KtzFnJxRBbD-98" target="3YbBTGY33KtzFnJxRBbD-106" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="754" y="2159.2822059645064" />
+              <mxPoint x="830" y="2290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-112" value="无骨不连、病理性骨吸收" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="850" y="2453.5011804976853" width="180" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3YbBTGY33KtzFnJxRBbD-113" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;noEdgeStyle=1;orthogonal=1;" parent="1" source="3YbBTGY33KtzFnJxRBbD-98" target="3YbBTGY33KtzFnJxRBbD-112" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="754" y="2169.2822059645064" />
+              <mxPoint x="828" y="2395.661180497685" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
