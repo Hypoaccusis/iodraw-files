@@ -328,9 +328,14 @@
             <mxPoint x="690" y="1450" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="x2fNM4u5pJEfX1w6XfNS-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" target="x2fNM4u5pJEfX1w6XfNS-30">
+        <mxCell id="x2fNM4u5pJEfX1w6XfNS-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" target="x2fNM4u5pJEfX1w6XfNS-30">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="690" y="1450" as="sourcePoint" />
+            <mxPoint x="670" y="1360" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="690" y="1360" />
+              <mxPoint x="761" y="1360" />
+              <mxPoint x="761" y="1510" />
+            </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="x2fNM4u5pJEfX1w6XfNS-26" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑;&quot;&gt;牙列完整性：&lt;/span&gt;&lt;span style=&quot;font-size:16.0pt;font-family:微软雅黑;mso-ascii-font-family:微软雅黑;mso-fareast-font-family:&amp;lt;br/&amp;gt;微软雅黑;mso-bidi-font-family:+mn-cs;mso-bidi-theme-font:minor-bidi;color:#7030A0;&amp;lt;br/&amp;gt;mso-font-kerning:12.0pt;language:zh-CN;mso-style-textfill-type:solid;&amp;lt;br/&amp;gt;mso-style-textfill-fill-color:#7030A0;mso-style-textfill-fill-alpha:100.0%&quot;&gt;17,16,&lt;/span&gt;&lt;span style=&quot;font-size:16.0pt;font-family:微软雅黑;mso-ascii-font-family:微软雅黑;mso-fareast-font-family:&amp;lt;br/&amp;gt;微软雅黑;mso-bidi-font-family:+mn-cs;mso-bidi-theme-font:minor-bidi;color:#7030A0;&amp;lt;br/&amp;gt;mso-font-kerning:12.0pt;language:en-US;mso-style-textfill-type:solid;&amp;lt;br/&amp;gt;mso-style-textfill-fill-color:#7030A0;mso-style-textfill-fill-alpha:100.0%&quot;&gt; &lt;/span&gt;&lt;span style=&quot;font-size:16.0pt;font-family:微软雅黑;mso-ascii-font-family:微软雅黑;mso-fareast-font-family:&amp;lt;br/&amp;gt;微软雅黑;mso-bidi-font-family:+mn-cs;mso-bidi-theme-font:minor-bidi;color:#7030A0;&amp;lt;br/&amp;gt;mso-font-kerning:12.0pt;language:zh-CN;mso-style-textfill-type:solid;&amp;lt;br/&amp;gt;mso-style-textfill-fill-color:#7030A0;mso-style-textfill-fill-alpha:100.0%&quot;&gt;21,22,23,24,26,27,&lt;/span&gt;&lt;span style=&quot;font-size:16.0pt;font-family:微软雅黑;mso-ascii-font-family:微软雅黑;mso-fareast-font-family:&amp;lt;br/&amp;gt;微软雅黑;mso-bidi-font-family:+mn-cs;mso-bidi-theme-font:minor-bidi;color:#7030A0;&amp;lt;br/&amp;gt;mso-font-kerning:12.0pt;language:zh-CN;mso-style-textfill-type:solid;&amp;lt;br/&amp;gt;mso-style-textfill-fill-color:#7030A0;mso-style-textfill-fill-alpha:100.0%&quot;&gt;36,32,31,&lt;/span&gt;&lt;span style=&quot;font-size:16.0pt;font-family:微软雅黑;mso-ascii-font-family:微软雅黑;mso-fareast-font-family:&amp;lt;br/&amp;gt;微软雅黑;mso-bidi-font-family:+mn-cs;mso-bidi-theme-font:minor-bidi;color:#7030A0;&amp;lt;br/&amp;gt;mso-font-kerning:12.0pt;language:zh-CN;mso-style-textfill-type:solid;&amp;lt;br/&amp;gt;mso-style-textfill-fill-color:#7030A0;mso-style-textfill-fill-alpha:100.0%&quot;&gt;41,42,46缺失&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
