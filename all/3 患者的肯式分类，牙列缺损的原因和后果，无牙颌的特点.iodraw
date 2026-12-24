@@ -362,7 +362,7 @@
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="660" y="1360" as="sourcePoint" />
             <Array as="points">
-              <mxPoint x="760" y="1674" />
+              <mxPoint x="760" y="1360" />
               <mxPoint x="760" y="1634" />
             </Array>
           </mxGeometry>
