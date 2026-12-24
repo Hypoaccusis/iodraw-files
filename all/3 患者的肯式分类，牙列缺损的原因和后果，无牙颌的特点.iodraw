@@ -367,8 +367,8 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="x2fNM4u5pJEfX1w6XfNS-44" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑; font-weight: bold;&quot;&gt;缺牙区情况&amp;nbsp;&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="560" y="1370" width="730" height="40" as="geometry" />
+        <mxCell id="x2fNM4u5pJEfX1w6XfNS-44" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑; font-weight: bold;&quot;&gt;缺牙区情况&lt;/span&gt;&lt;span style=&quot;text-align: left; text-indent: 0.5in; background-color: transparent; font-size: 16pt; font-family: 微软雅黑; color: rgb(112, 48, 160);&quot;&gt;缺牙间隙大小充足；46&lt;br/&gt;拔牙窝尚未完全愈合&lt;/span&gt;&lt;span style=&quot;text-align: left; text-indent: 0.5in; background-color: transparent; font-size: 16pt; font-family: 微软雅黑;&quot;&gt;；牙槽嵴骨尖、骨隆突、倒凹无记录&lt;/span&gt;&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑; font-weight: bold;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑; font-weight: bold;&quot;&gt;&amp;nbsp;&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="1370" width="1220" height="40" as="geometry" />
         </mxCell>
         <mxCell id="x2fNM4u5pJEfX1w6XfNS-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" target="x2fNM4u5pJEfX1w6XfNS-47" source="rvkeZrAhC1HbE573x2Te-14">
           <mxGeometry relative="1" as="geometry">
