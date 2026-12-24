@@ -300,12 +300,11 @@
             <mxPoint x="810" y="550" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="x2fNM4u5pJEfX1w6XfNS-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" target="x2fNM4u5pJEfX1w6XfNS-26">
+        <mxCell id="x2fNM4u5pJEfX1w6XfNS-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" target="x2fNM4u5pJEfX1w6XfNS-26" source="rvkeZrAhC1HbE573x2Te-89">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="690" y="1450" as="sourcePoint" />
             <Array as="points">
-              <mxPoint x="690" y="1370" />
-              <mxPoint x="760" y="1370" />
+              <mxPoint x="760" y="1360" />
               <mxPoint x="760" y="1290" />
             </Array>
           </mxGeometry>
