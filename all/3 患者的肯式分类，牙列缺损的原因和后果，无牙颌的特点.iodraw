@@ -304,22 +304,23 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="x2fNM4u5pJEfX1w6XfNS-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" target="x2fNM4u5pJEfX1w6XfNS-10">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="761" y="630" as="sourcePoint" />
-            <Array as="points">
-              <mxPoint x="750" y="630" />
-              <mxPoint x="750" y="631" />
-              <mxPoint x="780" y="631" />
-              <mxPoint x="780" y="545" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
         <mxCell id="x2fNM4u5pJEfX1w6XfNS-9" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑; font-weight: bold;&quot;&gt;颞下颌关节检查&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="560" y="530" width="160" height="40" as="geometry" />
         </mxCell>
         <mxCell id="x2fNM4u5pJEfX1w6XfNS-10" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑;&quot;&gt;关节、髁突双侧活动度与对称性，有无压痛&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="821" y="530" width="420" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="x2fNM4u5pJEfX1w6XfNS-16" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="680" y="420" as="sourcePoint" />
+            <mxPoint x="840" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x2fNM4u5pJEfX1w6XfNS-17" value="Label" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" connectable="0" vertex="1" parent="x2fNM4u5pJEfX1w6XfNS-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x2fNM4u5pJEfX1w6XfNS-18" value="Source" style="edgeLabel;resizable=0;html=1;;align=left;verticalAlign=bottom;" connectable="0" vertex="1" parent="x2fNM4u5pJEfX1w6XfNS-16">
+          <mxGeometry x="-1" relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
