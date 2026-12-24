@@ -181,19 +181,19 @@
           <mxGeometry x="840" y="920" width="540" height="40" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-79" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑;&quot;&gt;缺牙间隙：缺牙间隙尚充足&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="801" y="1080" width="260" height="40" as="geometry" />
+          <mxGeometry x="801" y="1000" width="260" height="40" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-80" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑;&quot;&gt;余留牙：&lt;/span&gt;&lt;span style=&quot;font-size:16.0pt;font-family:微软雅黑;mso-ascii-font-family:微软雅黑;mso-fareast-font-family:&amp;lt;br/&amp;gt;微软雅黑;mso-bidi-font-family:+mn-cs;mso-bidi-theme-font:minor-bidi;color:#7030A0;&amp;lt;br/&amp;gt;mso-font-kerning:12.0pt;language:zh-CN;mso-style-textfill-type:solid;&amp;lt;br/&amp;gt;mso-style-textfill-fill-color:#7030A0;mso-style-textfill-fill-alpha:100.0%&quot;&gt;13、14烤瓷修复；15,11,25,35&lt;/span&gt;&lt;span style=&quot;font-size:16.0pt;font-family:微软雅黑;&amp;lt;br/&amp;gt;mso-ascii-font-family:微软雅黑;mso-fareast-font-family:微软雅黑;mso-bidi-font-family:&amp;lt;br/&amp;gt;+mn-cs;mso-bidi-theme-font:minor-bidi;color:#7030A0;mso-font-kerning:12.0pt;&amp;lt;br/&amp;gt;language:en-US;mso-style-textfill-type:solid;mso-style-textfill-fill-color:&amp;lt;br/&amp;gt;#7030A0;mso-style-textfill-fill-alpha:100.0%&quot;&gt;Ⅰ &lt;/span&gt;&lt;span style=&quot;font-size:&amp;lt;br/&amp;gt;16.0pt;font-family:微软雅黑;mso-ascii-font-family:微软雅黑;mso-fareast-font-family:&amp;lt;br/&amp;gt;微软雅黑;mso-bidi-font-family:+mn-cs;mso-bidi-theme-font:minor-bidi;color:#7030A0;&amp;lt;br/&amp;gt;mso-font-kerning:12.0pt;language:zh-CN;mso-style-textfill-type:solid;&amp;lt;br/&amp;gt;mso-style-textfill-fill-color:#7030A0;mso-style-textfill-fill-alpha:100.0%&quot;&gt;度松动、无叩痛；余留牙无松动&lt;/span&gt;&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑;&quot;&gt;；牙体龋坏、牙髓活力、牙齿移位倾斜伸长情况无记录&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="801" y="1140" width="1180" height="40" as="geometry" />
+          <mxGeometry x="801" y="1060" width="1180" height="40" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-84" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="rvkeZrAhC1HbE573x2Te-79" edge="1">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="690" y="1130" as="sourcePoint" />
+            <mxPoint x="690" y="1050" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-85" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="rvkeZrAhC1HbE573x2Te-80" edge="1">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="690" y="1130" as="sourcePoint" />
+            <mxPoint x="690" y="1050" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-83" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑; font-weight: bold;&quot;&gt;牙列检查&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
