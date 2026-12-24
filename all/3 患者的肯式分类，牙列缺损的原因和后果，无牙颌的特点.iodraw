@@ -117,7 +117,7 @@
           <mxGeometry x="760" y="122" width="510" height="30" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-27" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑;&quot;&gt;侧面轮廓，颅颌面牙位置比例，有无颌骨前突/ 后缩&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="760" y="172" width="560" height="58" as="geometry" />
+          <mxGeometry x="760" y="190" width="560" height="40" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-43" value="下颌：Kennedy Ⅲ类第二亚类" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="400" y="80" width="170" height="40" as="geometry" />
@@ -286,6 +286,14 @@
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-115" value="功能影响" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="400" y="1910" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="x2fNM4u5pJEfX1w6XfNS-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" target="x2fNM4u5pJEfX1w6XfNS-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790" y="692" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x2fNM4u5pJEfX1w6XfNS-3" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑;&quot;&gt;侧面轮廓，颅颌面牙位置比例，有无颌骨前突/ 后缩&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="850" y="670" width="560" height="40" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
