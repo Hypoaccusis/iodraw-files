@@ -298,6 +298,10 @@
         <mxCell id="x2fNM4u5pJEfX1w6XfNS-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" target="x2fNM4u5pJEfX1w6XfNS-9" source="rvkeZrAhC1HbE573x2Te-13">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="540" y="630" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="550" y="370" />
+              <mxPoint x="550" y="550" />
+            </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="x2fNM4u5pJEfX1w6XfNS-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" target="x2fNM4u5pJEfX1w6XfNS-10">
@@ -306,8 +310,8 @@
             <Array as="points">
               <mxPoint x="750" y="630" />
               <mxPoint x="750" y="631" />
-              <mxPoint x="792" y="631" />
-              <mxPoint x="792" y="545" />
+              <mxPoint x="780" y="631" />
+              <mxPoint x="780" y="545" />
             </Array>
           </mxGeometry>
         </mxCell>
