@@ -132,10 +132,10 @@
           <mxGeometry x="780" y="512" width="440" height="30" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-49" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑;&quot;&gt;外耳道前壁触诊，咬合时髁突冲击强度双侧对比&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="780" y="562" width="100" height="30" as="geometry" />
+          <mxGeometry x="780" y="562" width="460" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="rvkeZrAhC1HbE573x2Te-50" value="不良口腔卫生与行为习惯" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="780" y="612" width="140" height="30" as="geometry" />
+        <mxCell id="rvkeZrAhC1HbE573x2Te-50" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑;&quot;&gt;开口度、开口型&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="780" y="612" width="290" height="30" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-71" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="rvkeZrAhC1HbE573x2Te-58" target="rvkeZrAhC1HbE573x2Te-60" edge="1">
           <mxGeometry relative="1" as="geometry" />
