@@ -25,7 +25,7 @@
         <mxCell id="rvkeZrAhC1HbE573x2Te-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="rvkeZrAhC1HbE573x2Te-11" target="rvkeZrAhC1HbE573x2Te-14" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="rvkeZrAhC1HbE573x2Te-11" value="牙列缺损" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+        <mxCell id="rvkeZrAhC1HbE573x2Te-11" value="一般检查" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="240" y="402" width="100" height="40" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-120" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="rvkeZrAhC1HbE573x2Te-12" target="rvkeZrAhC1HbE573x2Te-95" edge="1">
