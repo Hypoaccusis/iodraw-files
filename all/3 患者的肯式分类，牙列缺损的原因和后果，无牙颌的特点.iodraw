@@ -131,10 +131,10 @@
           <mxGeometry x="760" y="22" width="260" height="30" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-24" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑;&quot;&gt;颌面各部分比例，有无面部畸形&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="760" y="72" width="80" height="30" as="geometry" />
+          <mxGeometry x="760" y="72" width="320" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="rvkeZrAhC1HbE573x2Te-26" value="牙外伤" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="760" y="122" width="80" height="30" as="geometry" />
+        <mxCell id="rvkeZrAhC1HbE573x2Te-26" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑;&quot;&gt;口唇外形、松弛度、笑线高低，前牙与口唇位置关系&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="760" y="122" width="510" height="30" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-27" value="发育异常与遗传因素" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="760" y="172" width="120" height="30" as="geometry" />
