@@ -106,22 +106,22 @@
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="rvkeZrAhC1HbE573x2Te-47" edge="1">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="700" y="562" as="sourcePoint" />
+            <mxPoint x="720" y="562" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="rvkeZrAhC1HbE573x2Te-48" edge="1">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="700" y="562" as="sourcePoint" />
+            <mxPoint x="720" y="562" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="rvkeZrAhC1HbE573x2Te-49" edge="1">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="700" y="562" as="sourcePoint" />
+            <mxPoint x="720" y="562" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-57" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="rvkeZrAhC1HbE573x2Te-50" edge="1">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="700" y="562" as="sourcePoint" />
+            <mxPoint x="720" y="562" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-16" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑; font-weight: bold;&quot;&gt;颞下颌关节检查&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
@@ -158,16 +158,16 @@
           <mxGeometry x="400" width="170" height="40" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-47" value="重度牙周炎" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="760" y="462" width="100" height="30" as="geometry" />
+          <mxGeometry x="780" y="462" width="100" height="30" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-48" value="多发龋病及牙髓根尖周病" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="760" y="512" width="140" height="30" as="geometry" />
+          <mxGeometry x="780" y="512" width="140" height="30" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-49" value="长期缺牙未修复" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="760" y="562" width="100" height="30" as="geometry" />
+          <mxGeometry x="780" y="562" width="100" height="30" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-50" value="不良口腔卫生与行为习惯" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="760" y="612" width="140" height="30" as="geometry" />
+          <mxGeometry x="780" y="612" width="140" height="30" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-71" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="rvkeZrAhC1HbE573x2Te-58" target="rvkeZrAhC1HbE573x2Te-60" edge="1">
           <mxGeometry relative="1" as="geometry" />
