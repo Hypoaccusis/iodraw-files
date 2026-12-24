@@ -76,24 +76,22 @@
             <mxPoint x="700" y="212" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="rvkeZrAhC1HbE573x2Te-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="rvkeZrAhC1HbE573x2Te-28" edge="1">
+        <mxCell id="rvkeZrAhC1HbE573x2Te-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="700" y="212" as="sourcePoint" />
+            <mxPoint x="760" y="237" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="rvkeZrAhC1HbE573x2Te-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="rvkeZrAhC1HbE573x2Te-29" edge="1">
+        <mxCell id="rvkeZrAhC1HbE573x2Te-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="700" y="212" as="sourcePoint" />
+            <mxPoint x="760" y="287" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="rvkeZrAhC1HbE573x2Te-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="rvkeZrAhC1HbE573x2Te-30" edge="1">
+        <mxCell id="rvkeZrAhC1HbE573x2Te-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="700" y="212" as="sourcePoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="rvkeZrAhC1HbE573x2Te-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="rvkeZrAhC1HbE573x2Te-31" edge="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="700" y="212" as="sourcePoint" />
+            <mxPoint x="760" y="342" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="rvkeZrAhC1HbE573x2Te-23" edge="1">
@@ -138,18 +136,6 @@
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-27" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑;&quot;&gt;侧面轮廓，颅颌面牙位置比例，有无颌骨前突&lt;br/&gt;/ 后缩&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="760" y="172" width="510" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="rvkeZrAhC1HbE573x2Te-28" value="咬合创伤与不良修复体" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="760" y="222" width="140" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="rvkeZrAhC1HbE573x2Te-29" value="医源性/观念因素（重拔轻治）" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="760" y="272" width="160" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="rvkeZrAhC1HbE573x2Te-30" value="全身与行为因素（吸烟、糖尿病、口干等）" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="760" y="322" width="170" height="40" as="geometry" />
-        </mxCell>
-        <mxCell id="rvkeZrAhC1HbE573x2Te-31" value="肿瘤、囊肿、手术等" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="760" y="382" width="120" height="30" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-43" value="下颌：Kennedy Ⅲ类第二亚类" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="400" y="80" width="170" height="40" as="geometry" />
