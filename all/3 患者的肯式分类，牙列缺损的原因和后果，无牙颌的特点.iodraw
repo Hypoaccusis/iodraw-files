@@ -116,8 +116,8 @@
         <mxCell id="rvkeZrAhC1HbE573x2Te-26" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑;&quot;&gt;口唇外形、松弛度、笑线高低，前牙与口唇位置关系&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="760" y="122" width="510" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="rvkeZrAhC1HbE573x2Te-27" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑;&quot;&gt;侧面轮廓，颅颌面牙位置比例，有无颌骨前突&lt;br/&gt;/ 后缩&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="760" y="172" width="520" height="30" as="geometry" />
+        <mxCell id="rvkeZrAhC1HbE573x2Te-27" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑;&quot;&gt;侧面轮廓，颅颌面牙位置比例，有无颌骨前突/ 后缩&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="760" y="172" width="560" height="58" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-43" value="下颌：Kennedy Ⅲ类第二亚类" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="400" y="80" width="170" height="40" as="geometry" />
