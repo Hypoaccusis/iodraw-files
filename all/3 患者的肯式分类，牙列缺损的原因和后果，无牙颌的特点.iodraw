@@ -162,12 +162,6 @@
         <mxCell id="rvkeZrAhC1HbE573x2Te-75" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="rvkeZrAhC1HbE573x2Te-58" target="rvkeZrAhC1HbE573x2Te-64" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="rvkeZrAhC1HbE573x2Te-76" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="rvkeZrAhC1HbE573x2Te-58" target="rvkeZrAhC1HbE573x2Te-69" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="rvkeZrAhC1HbE573x2Te-77" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="rvkeZrAhC1HbE573x2Te-58" target="rvkeZrAhC1HbE573x2Te-70" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-58" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑; font-weight: bold;&quot;&gt;口内一般情况&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="560" y="860" width="140" height="40" as="geometry" />
         </mxCell>
@@ -185,12 +179,6 @@
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-64" value="&lt;p style=&quot;language:zh-CN;line-height:150%;margin-top:0pt;margin-bottom:0pt;&lt;br/&gt;margin-left:0in;text-indent:.5in;text-align:left;direction:ltr;unicode-bidi:&lt;br/&gt;embed;mso-line-break-override:none;word-break:normal;punctuation-wrap:hanging&quot;&gt;&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑;&quot;&gt;舌、口底、前庭沟、唇颊系带、软硬腭情况。&lt;/span&gt;&lt;/p&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="840" y="920" width="540" height="40" as="geometry" />
-        </mxCell>
-        <mxCell id="rvkeZrAhC1HbE573x2Te-69" value="食物嵌塞、龋病牙周病加重" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="840" y="980" width="180" height="40" as="geometry" />
-        </mxCell>
-        <mxCell id="rvkeZrAhC1HbE573x2Te-70" value="余留牙负担加重、松动加速" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="840" y="1040" width="160" height="40" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-79" value="咀嚼效率下降" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="720" y="1100" width="100" height="40" as="geometry" />
