@@ -303,6 +303,12 @@
         <mxCell id="x2fNM4u5pJEfX1w6XfNS-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" target="x2fNM4u5pJEfX1w6XfNS-10">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="761" y="630" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="750" y="630" />
+              <mxPoint x="750" y="631" />
+              <mxPoint x="792" y="631" />
+              <mxPoint x="792" y="545" />
+            </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="x2fNM4u5pJEfX1w6XfNS-9" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑; font-weight: bold;&quot;&gt;颞下颌关节检查&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
