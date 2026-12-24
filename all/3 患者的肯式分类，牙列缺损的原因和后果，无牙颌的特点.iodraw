@@ -38,7 +38,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-12" value="无牙颌" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="220" y="1870" width="100" height="40" as="geometry" />
+          <mxGeometry x="220" y="1880" width="100" height="40" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="rvkeZrAhC1HbE573x2Te-13" target="rvkeZrAhC1HbE573x2Te-15" edge="1">
           <mxGeometry relative="1" as="geometry" />
@@ -197,7 +197,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-83" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑; font-weight: bold;&quot;&gt;牙列检查&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="560" y="1190" width="140" height="40" as="geometry" />
+          <mxGeometry x="560" y="1110" width="140" height="40" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-89" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑; font-weight: bold;&quot;&gt;牙周检查&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="560" y="1340" width="100" height="40" as="geometry" />
@@ -206,25 +206,25 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-95" value="定义" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="380" y="1670" width="100" height="40" as="geometry" />
+          <mxGeometry x="380" y="1680" width="100" height="40" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-96" value="上下颌全部牙齿缺失" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="540" y="1670" width="120" height="40" as="geometry" />
+          <mxGeometry x="540" y="1680" width="120" height="40" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-100" value="牙槽嵴持续、不可逆吸收" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="540" y="1750" width="150" height="40" as="geometry" />
+          <mxGeometry x="540" y="1760" width="150" height="40" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-101" value="下颌吸收速度约为上颌3–4倍" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="540" y="1810" width="160" height="40" as="geometry" />
+          <mxGeometry x="540" y="1820" width="160" height="40" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-102" value="黏膜变薄、系带附着接近嵴顶" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="540" y="1870" width="180" height="40" as="geometry" />
+          <mxGeometry x="540" y="1880" width="180" height="40" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-103" value="颌间距离改变、面下1/3变短" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="540" y="1930" width="160" height="40" as="geometry" />
+          <mxGeometry x="540" y="1940" width="160" height="40" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-104" value="唇颊部塌陷、苍老面容" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="540" y="1990" width="130" height="40" as="geometry" />
+          <mxGeometry x="540" y="2000" width="130" height="40" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-106" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="rvkeZrAhC1HbE573x2Te-105" target="rvkeZrAhC1HbE573x2Te-100" edge="1">
           <mxGeometry relative="1" as="geometry" />
@@ -242,19 +242,19 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-105" value="解剖与组织变化" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="380" y="1870" width="120" height="40" as="geometry" />
+          <mxGeometry x="380" y="1880" width="120" height="40" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-111" value="咀嚼效率严重下降" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="540" y="2050" width="120" height="40" as="geometry" />
+          <mxGeometry x="540" y="2060" width="120" height="40" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-112" value="发音障碍" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="540" y="2110" width="100" height="40" as="geometry" />
+          <mxGeometry x="540" y="2120" width="100" height="40" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-113" value="吞咽不适" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="540" y="2170" width="100" height="40" as="geometry" />
+          <mxGeometry x="540" y="2180" width="100" height="40" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-114" value="颞下颌关节紊乱" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="540" y="2230" width="120" height="40" as="geometry" />
+          <mxGeometry x="540" y="2240" width="120" height="40" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-116" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="rvkeZrAhC1HbE573x2Te-115" target="rvkeZrAhC1HbE573x2Te-112" edge="1">
           <mxGeometry relative="1" as="geometry" />
@@ -269,7 +269,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-115" value="功能影响" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="380" y="2140" width="100" height="40" as="geometry" />
+          <mxGeometry x="380" y="2150" width="100" height="40" as="geometry" />
         </mxCell>
         <mxCell id="x2fNM4u5pJEfX1w6XfNS-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" target="x2fNM4u5pJEfX1w6XfNS-3" source="rvkeZrAhC1HbE573x2Te-16">
           <mxGeometry relative="1" as="geometry">
