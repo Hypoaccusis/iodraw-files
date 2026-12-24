@@ -299,8 +299,8 @@
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="540" y="630" as="sourcePoint" />
             <Array as="points">
-              <mxPoint x="550" y="370" />
-              <mxPoint x="550" y="550" />
+              <mxPoint x="520" y="370" />
+              <mxPoint x="520" y="550" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -316,7 +316,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="x2fNM4u5pJEfX1w6XfNS-9" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑; font-weight: bold;&quot;&gt;颞下颌关节检查&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="600" y="530" width="160" height="40" as="geometry" />
+          <mxGeometry x="560" y="530" width="160" height="40" as="geometry" />
         </mxCell>
         <mxCell id="x2fNM4u5pJEfX1w6XfNS-10" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑;&quot;&gt;关节、髁突双侧活动度与对称性，有无压痛&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="821" y="530" width="420" height="30" as="geometry" />
