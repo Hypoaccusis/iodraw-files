@@ -158,7 +158,7 @@
         <mxCell id="rvkeZrAhC1HbE573x2Te-77" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="rvkeZrAhC1HbE573x2Te-58" target="rvkeZrAhC1HbE573x2Te-70" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="rvkeZrAhC1HbE573x2Te-58" value="局部口腔后果" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+        <mxCell id="rvkeZrAhC1HbE573x2Te-58" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑; font-weight: bold;&quot;&gt;口内一般情况&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="560" y="860" width="100" height="40" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-60" value="邻牙倾斜、移位" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
@@ -313,7 +313,7 @@
         <mxCell id="x2fNM4u5pJEfX1w6XfNS-20" value="" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;endArrow=classic;html=1;curved=0;rounded=0;endSize=8;startSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="x2fNM4u5pJEfX1w6XfNS-9">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="730" y="440" as="sourcePoint" />
-            <mxPoint x="790" y="560" as="targetPoint" />
+            <mxPoint x="810" y="550" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
