@@ -76,12 +76,6 @@
             <mxPoint x="700" y="212" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="rvkeZrAhC1HbE573x2Te-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" edge="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="700" y="212" as="sourcePoint" />
-            <mxPoint x="760" y="237" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="rvkeZrAhC1HbE573x2Te-23" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="700" y="212" as="sourcePoint" />
@@ -131,7 +125,7 @@
         <mxCell id="rvkeZrAhC1HbE573x2Te-44" value="上颌：Kennedy Ⅰ类第一亚类" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="400" width="170" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="rvkeZrAhC1HbE573x2Te-47" value="重度牙周炎" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+        <mxCell id="rvkeZrAhC1HbE573x2Te-47" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑;&quot;&gt;关节、髁突双侧活动度与对称性，有无压痛&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="780" y="462" width="100" height="30" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-48" value="多发龋病及牙髓根尖周病" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
