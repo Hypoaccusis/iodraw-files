@@ -28,9 +28,6 @@
         <mxCell id="rvkeZrAhC1HbE573x2Te-11" value="一般检查" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="240" y="402" width="100" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="rvkeZrAhC1HbE573x2Te-120" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="rvkeZrAhC1HbE573x2Te-12" target="rvkeZrAhC1HbE573x2Te-95" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-121" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="rvkeZrAhC1HbE573x2Te-12" target="rvkeZrAhC1HbE573x2Te-105" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
@@ -203,15 +200,6 @@
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-89" value="&lt;span style=&quot;font-size: 16pt; font-family: 微软雅黑; font-weight: bold;&quot;&gt;牙周检查&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="560" y="1190" width="100" height="40" as="geometry" />
-        </mxCell>
-        <mxCell id="rvkeZrAhC1HbE573x2Te-99" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="rvkeZrAhC1HbE573x2Te-95" target="rvkeZrAhC1HbE573x2Te-96" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="rvkeZrAhC1HbE573x2Te-95" value="定义" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="380" y="1680" width="100" height="40" as="geometry" />
-        </mxCell>
-        <mxCell id="rvkeZrAhC1HbE573x2Te-96" value="上下颌全部牙齿缺失" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="540" y="1680" width="120" height="40" as="geometry" />
         </mxCell>
         <mxCell id="rvkeZrAhC1HbE573x2Te-100" value="&lt;div&gt;牙槽骨：15、11、25、35 牙槽骨吸收至根中 1/3 水平；其中 25 近中可见牙槽骨角形吸收。&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="670" y="1760" width="490" height="40" as="geometry" />
